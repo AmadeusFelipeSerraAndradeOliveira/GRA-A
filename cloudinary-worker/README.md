@@ -15,9 +15,9 @@ Este Cloudflare Worker assina cada envio para o Cloudinary no servidor. A loja e
    ```
 
 4. Publique: `npx wrangler@latest deploy --config cloudinary-worker/wrangler.toml`.
-5. Copie a URL `workers.dev` retornada, abra o painel administrativo da loja → Produtos → Configurar upload e salve a URL terminada em `/upload`.
+5. O Worker já publicado para esta loja usa `https://graca-cloudinary-upload.amadeusoliveira2005.workers.dev/upload`. O site contém essa URL como padrão; o painel administrativo também permite confirmá-la ou substituí-la.
 6. Faça um envio de teste com uma imagem sem dados pessoais. Confira a URL no Cloudinary e no documento `products/{id}` no Firestore.
 
 O Worker permite somente os domínios enumerados em `ALLOWED_ORIGINS`. Ao usar outro domínio publicado ou endereço local, atualize essa lista antes de publicar o Worker. O projeto Firebase deve permitir o login anônimo para reservas; para o upload, o administrador precisa usar e-mail/senha e confirmar o e-mail.
 
-Remover a foto no editor remove a referência do produto; não apaga o ativo do Cloudinary. A exclusão do arquivo remoto não faz parte deste endpoint.
+Remover a foto no editor remove a referência do produto; não apaga o ativo do Cloudinary. A exclusão do arquivo remoto não faz parte deste endpoint. A API Secret que foi compartilhada anteriormente deve ser rotacionada antes de configurar o Worker; cadastre o novo valor diretamente como segredo do Cloudflare, sem colocá-lo no chat, site ou GitHub.
