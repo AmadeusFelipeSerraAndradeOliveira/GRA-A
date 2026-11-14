@@ -35,11 +35,21 @@ Depois de publicar o Worker, abra **Produtos → Configurar upload** no painel, 
 
 ## WhatsApp e avisos de novas reservas
 
-As reservas novas aparecem em tempo real quando o painel administrativo está aberto. Também foi preparada uma inscrição de push com OneSignal: depois de publicar o Worker descrito abaixo, clique em **Visão Geral → Ativar avisos em segundo plano** em cada aparelho administrativo. O app OneSignal da GRAÇA já foi criado e o site `https://graca-454ff.web.app` foi cadastrado nele. O serviço usa um Worker gratuito fora do Firebase para enviar o push e o OneSignal para entregá-lo ao navegador; o segredo da API fica no Cloudflare, nunca no site.
+As reservas novas aparecem em tempo real quando o painel administrativo está aberto. Também foi preparada uma inscrição de push com OneSignal: depois de publicar o Worker descrito abaixo, clique em **Visão Geral → Ativar avisos em segundo plano** em cada aparelho administrativo. O app OneSignal da GRAÇA já foi criado e o site `https://gracaoficial.com` foi cadastrado nele. O serviço usa um Worker gratuito fora do Firebase para enviar o push e o OneSignal para entregá-lo ao navegador; o segredo da API fica no Cloudflare, nunca no site.
 
 ### Ativar notificações fora do navegador
 
-1. O app OneSignal **GRAÇA GMC - Avisos administrativos** já está criado com Web Push para `https://graca-454ff.web.app`. O App ID público já está preenchido em `push-config.js` e `cloudflare-push/wrangler.toml`.
+O aplicativo OneSignal atual aceita inscrições somente em `https://gracaoficial.com`. Em outros endereços (incluindo `web.app`, `firebaseapp.com` e ambiente local), o botão abre esse painel para concluir a ativação; entre novamente na conta administrativa se necessário. `push-config.js` registra esse endereço em `oneSignalOrigin`. Permitir uma origem no Worker não altera a origem aceita pelo OneSignal. Para usar outro domínio, configure um aplicativo OneSignal para ele e ajuste também os IDs e as origens do serviço de avisos.
+
+O SDK inicializa uma única vez por página, inclusive quando o painel é aberto várias vezes. Se a inicialização falhar, recarregue a página; uma falha no download do script permite tentar novamente. Valide a integração local com `node --test scripts/admin-push-test.cjs`.
+
+No Android, abra `https://gracaoficial.com/#admin` diretamente no Chrome normal. O painel prepara o SDK antes de liberar o botão; a solicitação de permissão usa essa instância pronta no próprio toque. A inscrição só é registrada no Worker depois de o OneSignal fornecer ID, token push e `optedIn: true`, com espera de até 45 segundos para essa confirmação. O progresso e os erros permanecem visíveis abaixo do botão. Caso a permissão esteja bloqueada, permita Notificações nas permissões do site e confira também as notificações do Chrome nas configurações do Android.
+
+O envio ao OneSignal inclui `en` como idioma padrão obrigatório e `pt` como tradução, ambos com a mensagem em português. O Worker só registra o aviso como enviado após receber um ID de notificação não vazio; isso confirma a criação no OneSignal, não a entrega ao aparelho. Falhas HTTP e de conexão liberam a marca temporária para permitir nova tentativa dentro da janela do pedido. Uma resposta sem destinatários ativos não é apresentada como envio concluído. Os códigos `ONESIGNAL_INVALID_REQUEST`, `ONESIGNAL_AUTH_ERROR`, `ONESIGNAL_RATE_LIMIT` e `ONESIGNAL_UNAVAILABLE` distinguem falhas sem expor chaves ou IDs de destinatários ao cliente.
+
+Execute `npm run test:push` para validar o navegador e o Worker com tokens RSA e serviços simulados, sem criar pedidos ou enviar notificações reais. Alterações em `cloudflare-push/src/index.js` precisam ser publicadas separadamente com `wrangler deploy` na pasta `cloudflare-push`; publicar somente o Firebase Hosting não atualiza esse serviço. O segredo `ONESIGNAL_REST_API_KEY` deve permanecer na Cloudflare.
+
+1. O app OneSignal **GRAÇA GMC - Avisos administrativos** já está criado com Web Push para `https://gracaoficial.com`. O App ID público já está preenchido em `push-config.js` e `cloudflare-push/wrangler.toml`.
 2. Entre em uma conta Cloudflare e abra um terminal na pasta `cloudflare-push`:
 
    ```powershell
@@ -85,6 +95,8 @@ Uma mensagem automática pelo WhatsApp, sem clique do cliente, não pode ser env
 3. Adicione `localhost`, `127.0.0.1` e `amadeusfelipeserraandradeoliveira.github.io` em **Authentication → Settings → Authorized domains**, conforme os endereços usados.
 
 ## Dados principais
+
+O painel **Clientes / VIP** apresenta uma tabela única, com busca por nome, e-mail, telefone e pedido; filtros Todos, VIP, Clientes e Passantes; ordenação e páginas de 12 registros. Conta e associação VIP do mesmo UID aparecem uma única vez, com as ações de ambas disponíveis em **Gerenciar**. Contas com UIDs distintos continuam separadas mesmo quando compartilham um contato. WhatsApp e os fluxos existentes de remoção VIP e exclusão de cadastro são preservados. A redefinição em lote fica em **Gestão de cadastros**, com as mesmas confirmações e cópia de segurança. Execute `npm run test:customers` para validar a composição e os filtros da tabela.
 
 - `products` guarda catálogo, quantidades por tamanho e URLs do Cloudinary; `productCosts` mantém custo privado. Produtos antigos sem divisão por tamanho carregam o estoque total na primeira variação até a equipe informar os números reais.
 - `orders` guarda solicitações e histórico. A redefinição completa do site pode apagá-los somente após gerar uma cópia JSON, confirmar a senha administrativa e digitar `REDEFINIR SITE`; os cadastros de clientes, contas Firebase e administradores são preservados. Esse fluxo não apaga as fotos armazenadas no Cloudinary.
