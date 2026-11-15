@@ -63,7 +63,7 @@ service cloud.firestore {
 
     function validCloudinaryImageUrl(value) {
       return value is string && value.size() <= 2048
-        && value.matches('https://res\\.cloudinary\\.com/imc3dn7g/image/upload/.*');
+        && value.matches('https://res\\.cloudinary\\.com/(imc3dn7g|mbqlrwfy)/image/upload/.*');
     }
 
     function validCloudinaryPublicId(value) {

@@ -257,7 +257,7 @@
 .offer-list-panel h3{margin:0 0 12px;font:11px var(--mono);letter-spacing:.06em}
 .offer-list-panel .admin-table{box-shadow:4px 4px 0 rgba(17,18,14,.08)}
 @media(max-width:640px){.modal:has(.offer-editor){padding:18px}.offer-editor-banner{padding:20px}.offer-editor-layout{grid-template-columns:1fr;gap:14px}.offer-preview-panel{order:-1}}
-.hero{background-image:linear-gradient(90deg,rgba(240,241,230,.93),rgba(240,241,230,.45)),url("https://res.cloudinary.com/imc3dn7g/image/upload/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important;background-position:center,right center;background-size:cover}
+.hero{background-image:linear-gradient(90deg,rgba(240,241,230,.93),rgba(240,241,230,.45)),url("assets/graca-modelo-hero.jpg")!important;background-position:center,right center;background-size:cover}
 .wordmark img{display:block;width:94px;height:58px;object-fit:contain;mix-blend-mode:multiply}
 .brand-story{background:#e5e8d8}
 .brand-story-heading{display:grid;grid-template-columns:1fr 1fr;align-items:end;gap:8vw;margin:36px 0 42px}
@@ -266,7 +266,7 @@
 .brand-story-heading p{max-width:420px;margin:0;font-size:17px;line-height:1.6}
 .brand-story-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
 .brand-story-card{margin:0;background:var(--paper);border:1px solid var(--ink);padding:10px;display:flex;flex-direction:column}
-.brand-story-card img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff}
+.brand-story-card img{display:block;width:100%;aspect-ratio:1;object-fit:cover;object-position:center 30%;background:#fff}
 .brand-story-card figcaption{padding:12px 4px 4px;font:10px var(--mono);line-height:1.5}
 .vip-access-notice{margin:20px auto;padding:18px;border:2px solid var(--ink);background:var(--yellow);max-width:620px;text-align:left;box-shadow:6px 6px 0 var(--ink)}
 .vip-access-notice p{margin:8px 0 13px}
@@ -291,7 +291,7 @@
 
 /* Direção de arte, seleção de peça e comentários compartilhados. */
 .hero.page-section{
-  background-image:linear-gradient(90deg,rgba(240,241,230,.98) 0%,rgba(240,241,230,.9) 36%,rgba(240,241,230,.42) 70%,rgba(240,241,230,.24) 100%),url("https://res.cloudinary.com/imc3dn7g/image/upload/f_auto,q_auto,w_1920/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important;
+  background-image:linear-gradient(90deg,rgba(240,241,230,.98) 0%,rgba(240,241,230,.9) 36%,rgba(240,241,230,.42) 70%,rgba(240,241,230,.24) 100%),url("assets/graca-modelo-hero.jpg")!important;
   background-position:center,right 38%;background-size:cover
 }
 .hero-copy{max-width:660px}
@@ -348,7 +348,7 @@
 .vip-dashboard-card .mini-button{display:inline-flex;align-items:center;gap:8px}
 .vip-dashboard-card .fine-print{display:block}
 @media(max-width:850px){
-  .hero.page-section{background-image:linear-gradient(180deg,rgba(240,241,230,.97) 0%,rgba(240,241,230,.83) 43%,rgba(240,241,230,.34) 100%),url("https://res.cloudinary.com/imc3dn7g/image/upload/f_auto,q_auto,w_1400/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important;background-position:center,right center}
+  .hero.page-section{background-image:linear-gradient(180deg,rgba(240,241,230,.97) 0%,rgba(240,241,230,.83) 43%,rgba(240,241,230,.34) 100%),url("assets/graca-modelo-hero.jpg")!important;background-position:center,right center}
   .art-frame{height:clamp(310px,60vw,430px)}
   .modal:has(.product-detail){width:min(720px,calc(100vw - 30px));padding:26px}
 }
@@ -470,7 +470,7 @@ body{background-color:var(--paper);color:var(--ink)}
 
 /* Abertura mais próxima da identidade gráfica, com contraste acolhedor. */
 .hero.page-section{
-  background-image:linear-gradient(90deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.77) 42%,rgba(98,76,67,.63) 73%,rgba(98,76,67,.49) 100%),url("https://res.cloudinary.com/imc3dn7g/image/upload/f_auto,q_auto,w_1920/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important;
+  background-image:linear-gradient(90deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.77) 42%,rgba(98,76,67,.63) 73%,rgba(98,76,67,.49) 100%),url("assets/graca-modelo-hero.jpg")!important;
   background-position:center,right 38%;background-size:cover;color:#fffaf1
 }
 .hero-copy .eyebrow{color:rgba(255,250,241,.8)}
@@ -485,10 +485,10 @@ body{background-color:var(--paper);color:var(--ink)}
 .hero .pill-button.dark:hover{background:var(--yellow);color:#17120f;transform:translateY(-2px)}
 .hero-bottom{color:rgba(255,250,241,.88)}
 @media(max-width:850px){
-  .hero.page-section{background-image:linear-gradient(180deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.79) 43%,rgba(98,76,67,.62) 100%),url("https://res.cloudinary.com/imc3dn7g/image/upload/f_auto,q_auto,w_1400/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important;background-position:center,right center}
+  .hero.page-section{background-image:linear-gradient(180deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.79) 43%,rgba(98,76,67,.62) 100%),url("assets/graca-modelo-hero.jpg")!important;background-position:center,right center}
 }
 @media(max-width:600px){
-  .hero.page-section{background-image:linear-gradient(180deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.8) 49%,rgba(98,76,67,.68) 100%),url("https://res.cloudinary.com/imc3dn7g/image/upload/f_auto,q_auto,w_1400/v1794144019/graca/brand/hero-editorial-heart-look.jpg")!important}
+  .hero.page-section{background-image:linear-gradient(180deg,rgba(81,69,65,.88) 0%,rgba(88,72,67,.8) 49%,rgba(98,76,67,.68) 100%),url("assets/graca-modelo-hero.jpg")!important}
   .hero-slogan span{box-shadow:2px 2px 0 rgba(15,12,12,.46)}
 }
 
@@ -598,7 +598,7 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}
 .brand-story-card figcaption{font:700 9px var(--sans);letter-spacing:.04em}
 
 .community.page-section{position:relative;isolation:isolate;min-height:660px;overflow:hidden;padding:clamp(64px,8vw,112px) clamp(24px,7vw,108px);border-radius:22px;background:#d9fb38;color:var(--ink);text-align:left}
-.community:after{content:"";position:absolute;z-index:0;top:50%;right:4%;width:42%;height:84%;transform:translateY(-50%);border:1px solid rgba(33,25,22,.1);border-radius:46% 46% 15px 15px;background:#d9fb38 url("assets/graca-campanha-modelo-ficticia.png") 72% center/cover no-repeat;box-shadow:14px 14px 0 var(--pink)}
+.community:after{content:"";position:absolute;z-index:0;top:50%;right:4%;width:42%;height:84%;transform:translateY(-50%);border:1px solid rgba(33,25,22,.1);border-radius:46% 46% 15px 15px;background:#d9fb38 url("assets/graca-modelo-comunidade.jpg") 72% center/cover no-repeat;box-shadow:14px 14px 0 var(--pink)}
 .community .section-kicker,.community h2,.community>p,.community .vip-benefits,.community .vip-access-notice,.community>#vipJoinBtn,.community>small{position:relative;z-index:1;max-width:56%}
 .community h2{margin:20px 0;color:var(--ink);font-size:clamp(46px,5.1vw,76px);line-height:.92;letter-spacing:-.075em}
 .community h2 em{color:var(--pink)}
@@ -944,4 +944,187 @@ body{font-family:var(--sans);-webkit-font-smoothing:antialiased}
   .customer-directory-table td{padding:16px 12px}
   .customer-directory-footer{align-items:flex-start;flex-direction:column;gap:14px}
   .customer-pagination{width:100%;justify-content:flex-end}
+}
+
+/* Painel administrativo: mesma hierarquia visual do diretório Clientes / VIP. */
+.admin-shell{
+  --admin-olive:#35432b;
+  --admin-lime:#cef36b;
+  --admin-line:#dfe3d6;
+  min-height:calc(100vh - 104px);
+  margin:0;
+  padding:0 0 28px;
+  background:#edf0e5;
+  color:#22251e;
+}
+.admin-top{
+  min-height:72px;
+  padding:15px clamp(18px,4vw,64px);
+  background:var(--admin-olive);
+  color:#fff;
+  box-shadow:0 5px 20px #28351d18;
+}
+.admin-top>b{font:800 15px var(--sans);letter-spacing:.025em}
+.admin-top .fine-print{color:#e6ecd9;opacity:.85}
+.admin-layout{
+  grid-template-columns:minmax(190px,230px) minmax(0,1fr);
+  gap:18px;
+  width:min(1540px,100%);
+  min-height:0;
+  margin:0 auto;
+  padding:20px clamp(14px,3vw,36px);
+}
+.admin-side{
+  position:sticky;
+  top:18px;
+  align-self:start;
+  padding:12px;
+  border:1px solid #dce1d2;
+  border-radius:18px;
+  background:#e4e9d9;
+  box-shadow:0 8px 26px #23301708;
+}
+.admin-side button{
+  min-height:44px;
+  padding:11px 13px;
+  border-radius:10px;
+  color:#3b4634;
+  font:600 12px var(--sans);
+  letter-spacing:.01em;
+  transition:background .18s,color .18s,transform .18s;
+}
+.admin-side button:hover{background:#f7f8f2;transform:translateX(2px)}
+.admin-side button.active,.admin-side button.active:hover{
+  background:var(--admin-olive);
+  color:#fff;
+  box-shadow:0 4px 12px #28351d1c;
+  transform:none;
+}
+.admin-content{
+  min-width:0;
+  padding:clamp(20px,3vw,36px);
+  border:1px solid #e1e4db;
+  border-radius:20px;
+  background:#f9faf6;
+  box-shadow:0 10px 32px #23301708;
+}
+.admin-content>.section-kicker{margin-bottom:10px;color:#56674a;font-size:10px}
+.admin-content>h2{margin:0 0 9px;color:#22251e;font:750 clamp(28px,3vw,40px)/1.12 var(--sans);letter-spacing:-.045em}
+.admin-content>p{max-width:920px;color:#62675c;font-size:14px;line-height:1.65}
+.admin-content .admin-cards{grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:14px;margin:24px 0}
+.admin-content .metric{min-height:118px;padding:18px;border:1px solid var(--admin-line);border-radius:15px;background:#fff;box-shadow:0 5px 16px #27321b08}
+.admin-content .metric span{color:#68705e;font:700 10px/1.45 var(--sans);letter-spacing:.04em}
+.admin-content .metric strong{margin-top:14px;color:var(--admin-olive);font:750 clamp(24px,3vw,34px)/1 var(--sans);letter-spacing:-.04em}
+.admin-content .admin-toolbar{
+  align-items:center;
+  margin:18px 0;
+  padding:12px 14px;
+  border:1px solid var(--admin-line);
+  border-radius:14px;
+  background:#fff;
+}
+.admin-content .admin-toolbar>span{color:#5f6657;font-size:13px}
+.admin-content .mini-button{
+  min-height:38px;
+  padding:9px 13px;
+  border-color:#cdd4c2;
+  border-radius:9px;
+  background:#fff;
+  color:var(--admin-olive);
+  font:600 11px var(--sans);
+  letter-spacing:.01em;
+  text-transform:none;
+  transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.admin-content .mini-button:hover{border-color:var(--admin-olive);background:#f2f5e9;transform:translateY(-1px)}
+.admin-content .mini-button.primary{border-color:var(--admin-olive);background:var(--admin-olive);color:#fff}
+.admin-content .mini-button.primary:hover{background:#435437}
+.admin-content .mini-button.danger,.admin-content .admin-actions .danger{border-color:#e5c7c2;background:#fff9f8;color:#a13b31}
+.admin-content .mini-button.danger:hover,.admin-content .admin-actions .danger:hover{background:#fff0ed}
+.admin-content .admin-filter-bar,.admin-content .finance-filters{
+  display:flex;
+  align-items:end;
+  flex-wrap:wrap;
+  gap:12px;
+  margin:18px 0;
+  padding:16px;
+  border:1px solid var(--admin-line);
+  border-radius:15px;
+  background:#fff;
+}
+.admin-content .admin-filter-bar label,.admin-content .finance-filters label{
+  display:grid;
+  gap:7px;
+  min-width:min(320px,100%);
+  color:#58624e;
+  font:700 10px var(--sans);
+  letter-spacing:.03em;
+}
+.admin-content .admin-filter-bar input,.admin-content .finance-filters input,.admin-content select{
+  min-height:42px;
+  padding:9px 12px;
+  border:1px solid #d8ded0;
+  border-radius:9px;
+  background:#fff;
+  color:#22251e;
+  font:13px var(--sans);
+}
+.admin-content .admin-table-wrap{
+  overflow:auto;
+  margin:18px 0;
+  border:1px solid var(--admin-line);
+  border-radius:15px;
+  background:#fff;
+  box-shadow:0 7px 24px #23301706;
+}
+.admin-content .admin-table{width:100%;min-width:680px;border-collapse:separate;border-spacing:0;background:transparent;font:13px/1.45 var(--sans)}
+.admin-content .admin-table th{padding:14px 13px;background:#e9ecdf;color:#3b4931;font:700 10px var(--sans);letter-spacing:.04em;white-space:nowrap}
+.admin-content .admin-table th:first-child{border-radius:12px 0 0 0}
+.admin-content .admin-table th:last-child{border-radius:0 12px 0 0}
+.admin-content .admin-table td{padding:13px;border-bottom:1px solid #edf0e9;vertical-align:middle}
+.admin-content .admin-table tbody tr:hover td{background:#f7f9f2}
+.admin-content .admin-table tbody tr:last-child td{border-bottom:0}
+.admin-content .empty-state{border:1px dashed #d5dccb;border-radius:14px;background:#fff;color:#626c57;font:600 12px/1.6 var(--sans)}
+.admin-content .finance-panel,.admin-content .offer-list-panel{
+  margin:18px 0;
+  padding:20px;
+  border:1px solid var(--admin-line);
+  border-radius:16px;
+  background:#fff;
+  box-shadow:0 7px 24px #23301706;
+}
+.admin-content .finance-panel h3,.admin-content .offer-list-panel h3{color:#43523a;font:700 12px var(--sans);letter-spacing:.04em}
+.admin-content .finance-bar-track{height:10px;border-radius:99px;background:#e9eddf}
+.admin-content .finance-bar-track b{border-radius:inherit;background:linear-gradient(90deg,#87b83b,var(--admin-olive))}
+.admin-content .admin-comment-card{padding:18px;border:1px solid var(--admin-line);border-radius:15px;background:#fff;box-shadow:0 5px 18px #23301706}
+.admin-content .comment-source-label{border-radius:99px;background:#eaf3d4;color:#47583a}
+.admin-content .status{border-radius:99px;padding:6px 10px;background:#eaf3d4;color:#3c5830;font:700 10px var(--sans)}
+.admin-content .status.pending{background:#fff2c7;color:#795c15}
+.admin-content .status.cancelled{background:#fde4df;color:#963d31}
+.admin-content .fine-print{line-height:1.65}
+.admin-content .sale-record,.admin-content .installment-preview{border-radius:11px;background:#eef5df;color:#3b4931;font:12px/1.7 var(--sans)}
+.admin-content :is(input,select,textarea):focus-visible{outline:2px solid #73954d;outline-offset:2px}
+@media(max-width:850px){
+  .admin-layout{grid-template-columns:minmax(0,1fr);gap:12px;padding:14px}
+  .admin-side{position:static;display:flex;gap:6px;overflow-x:auto;padding:8px;border-radius:14px;scrollbar-width:thin}
+  .admin-side button{flex:0 0 auto;min-height:40px;padding:9px 12px}
+  .admin-side button:hover{transform:none}
+  .admin-content{padding:22px 18px;border-radius:16px}
+}
+@media(max-width:560px){
+  .admin-top{align-items:center;flex-direction:row;gap:10px;padding:13px 14px}
+  .admin-top>b{font-size:12px}
+  .admin-top .mini-button{padding:8px 9px;font-size:10px}
+  .admin-top .fine-print{display:none}
+  .admin-layout{padding:10px}
+  .admin-content{padding:18px 13px;border-radius:14px}
+  .admin-content .admin-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+  .admin-content .metric{min-height:100px;padding:13px;border-radius:12px}
+  .admin-content .metric strong{font-size:25px}
+  .admin-content .admin-toolbar{align-items:stretch;flex-direction:column;padding:11px}
+  .admin-content .admin-toolbar>div,.admin-content .admin-shortcuts{display:flex;flex-wrap:wrap;gap:7px}
+  .admin-content .admin-filter-bar,.admin-content .finance-filters{align-items:stretch;flex-direction:column;padding:12px}
+  .admin-content .admin-filter-bar label,.admin-content .finance-filters label{min-width:0;width:100%}
+  .admin-content .finance-filters .mini-button{width:100%}
+  .admin-content .finance-panel,.admin-content .offer-list-panel{padding:14px;border-radius:13px}
 }

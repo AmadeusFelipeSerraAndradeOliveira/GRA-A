@@ -4,12 +4,11 @@ Este Cloudflare Worker assina cada envio para o Cloudinary no servidor. A loja e
 
 ## Configuração na conta do proprietário
 
-1. Crie ou use uma conta Cloudinary e anote o Cloud name, API Key e API Secret. Não envie esses valores por chat nem os salve no repositório.
+1. O Cloud name da nova conta está definido como `mbqlrwfy` em `cloudinary-worker/wrangler.toml` e `cloudinary-config.js`. Gere uma API Key e um API Secret novos depois de revogar os que foram compartilhados por chat.
 2. Instale e autentique o Wrangler na sua máquina com sua conta Cloudflare: `npx wrangler@latest login`.
-3. Configure os três valores como segredos do Worker, sem colocá-los no `wrangler.toml`:
+3. Configure apenas a API Key e o API Secret novos como segredos do Worker, sem colocá-los no `wrangler.toml`:
 
    ```powershell
-   npx wrangler@latest secret put CLOUDINARY_CLOUD_NAME --config cloudinary-worker/wrangler.toml
    npx wrangler@latest secret put CLOUDINARY_API_KEY --config cloudinary-worker/wrangler.toml
    npx wrangler@latest secret put CLOUDINARY_API_SECRET --config cloudinary-worker/wrangler.toml
    ```
