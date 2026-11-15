@@ -79,7 +79,7 @@ A página de configuração do OneSignal deve usar a origem exata do site. O arq
 
 O navegador não precisa estar aberto para exibir o push quando o aparelho está ligado, conectado à internet e o sistema permite notificações em segundo plano. Se o aparelho estiver desligado, sem rede ou com notificações bloqueadas, não há garantia de entrega imediata. No iPhone/iPad, o Web Push requer iOS/iPadOS 16.4 ou posterior e o site adicionado à Tela de Início. A OneSignal Free atualmente limita um envio a até 10.000 inscritos web; a Cloudflare Free tem limites diários de solicitações e armazenamento KV. Confira os limites atuais antes de crescer: [preços OneSignal](https://onesignal.com/pricing), [limites do Workers](https://developers.cloudflare.com/workers/platform/limits/) e [limites do Workers KV](https://developers.cloudflare.com/kv/platform/limits/).
 
-A confirmação da reserva também oferece uma mensagem pronta para o WhatsApp administrativo `+55 63 99305-1964`; quem reservou ainda precisa tocar em **Enviar**. Uma mensagem automática pelo WhatsApp, sem clique do cliente, exige conta WhatsApp Business e credenciais no servidor; não usamos API não oficial.
+A confirmação da reserva também oferece uma mensagem pronta para o WhatsApp administrativo `+55 63 8125-8397`; quem reservou ainda precisa tocar em **Enviar**. Uma mensagem automática pelo WhatsApp, sem clique do cliente, exige conta WhatsApp Business e credenciais no servidor; não usamos API não oficial.
 
 Uma mensagem automática pelo WhatsApp, sem clique do cliente, não pode ser enviada só pelo site estático. A plataforma oficial exige uma conta de WhatsApp Business configurada, credenciais guardadas no servidor e os modelos/permissões aplicáveis; não usamos API não oficial.
 

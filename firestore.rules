@@ -277,11 +277,12 @@ service cloud.firestore {
         ? data.address is map && data.address.keys().size() == 0
         : data.deliveryMethod == 'Entrega'
           && data.address is map
-          && data.address.keys().hasOnly(['zip', 'street', 'number', 'district', 'city', 'state'])
+          && data.address.keys().hasOnly(['zip', 'street', 'number', 'complement', 'district', 'city', 'state'])
           && data.address.keys().hasAll(['zip', 'street', 'number', 'district', 'city', 'state'])
           && data.address.zip is string && data.address.zip.size() <= 12
           && data.address.street is string && data.address.street.size() > 0 && data.address.street.size() <= 120
           && data.address.number is string && data.address.number.size() > 0 && data.address.number.size() <= 20
+          && (!('complement' in data.address) || (data.address.complement is string && data.address.complement.size() <= 120))
           && data.address.district is string && data.address.district.size() > 0 && data.address.district.size() <= 80
           && data.address.city is string && data.address.city.size() > 0 && data.address.city.size() <= 80
           && data.address.state is string && data.address.state.size() == 2;
